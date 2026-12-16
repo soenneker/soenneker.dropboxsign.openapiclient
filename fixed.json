@@ -12564,6 +12564,9 @@
             "type": "boolean",
             "description": "Whether this is a test, locked templates will only be available for editing if this is set to \u0060true\u0060. Defaults to \u0060false\u0060.",
             "default": false
+          },
+          "sender_options": {
+            "$ref": "#/components/schemas/EmbeddedEditUrlRequestSenderOptions"
           }
         }
       },
@@ -15174,6 +15177,9 @@
             "type": "boolean",
             "description": "Sent with a value of \u0060true\u0060 to ignore the validation errors from text tags extraction. Defaults to \u0060false\u0060.",
             "default": false
+          },
+          "sender_options": {
+            "$ref": "#/components/schemas/TemplateCreateRequestSenderOptions"
           }
         }
       },
@@ -15323,6 +15329,9 @@
             "type": "boolean",
             "description": "Sent with a value of \u0060true\u0060 to ignore the validation errors from text tags extraction. Defaults to \u0060false\u0060.",
             "default": false
+          },
+          "sender_options": {
+            "$ref": "#/components/schemas/TemplateCreateEmbeddedDraftRequestSenderOptions"
           }
         }
       },
@@ -15519,6 +15528,9 @@
             "type": "integer",
             "description": "When the signature request will expire. Unsigned signatures will be moved to the expired status, and no longer signable. See [Signature Request Expiration Date](https://developers.hellosign.com/docs/signature-request/expiration/) for details.\n\n**NOTE:** This does not correspond to the **expires_at** returned in the response.",
             "nullable": true
+          },
+          "sender_options": {
+            "$ref": "#/components/schemas/UnclaimedDraftCreateRequestSenderOptions"
           }
         },
         "description": ""
@@ -15720,6 +15732,9 @@
             "type": "integer",
             "description": "When the signature request will expire. Unsigned signatures will be moved to the expired status, and no longer signable. See [Signature Request Expiration Date](https://developers.hellosign.com/docs/signature-request/expiration/) for details.\n\n**NOTE:** This does not correspond to the **expires_at** returned in the response.",
             "nullable": true
+          },
+          "sender_options": {
+            "$ref": "#/components/schemas/UnclaimedDraftCreateEmbeddedRequestSenderOptions"
           }
         },
         "description": ""
@@ -15883,6 +15898,9 @@
             "type": "boolean",
             "description": "This allows the requester to specify whether the user is allowed to provide email addresses to CC when claiming the draft.",
             "default": false
+          },
+          "sender_options": {
+            "$ref": "#/components/schemas/UnclaimedDraftCreateEmbeddedWithTemplateRequestSenderOptions"
           }
         }
       },
@@ -15925,6 +15943,9 @@
             "type": "boolean",
             "description": "Whether this is a test, the signature request created from this draft will not be legally binding if set to \u0060true\u0060. Defaults to \u0060false\u0060.",
             "default": false
+          },
+          "sender_options": {
+            "$ref": "#/components/schemas/UnclaimedDraftEditAndResendRequestSenderOptions"
           }
         }
       },
@@ -18233,6 +18254,9 @@
               "$ref": "#/components/schemas/SignatureRequestResponseAttachment"
             },
             "description": "Signer attachments."
+          },
+          "sender_options": {
+            "$ref": "#/components/schemas/TemplateResponseSenderOptionsComposed"
           }
         },
         "description": "Contains information about the templates you and your team have created.",
@@ -19487,6 +19511,99 @@
           }
         ],
         "description": "The field detection method to use. Set to \u0060annotations\u0060 to detect PDF form annotations or \u0060text_tags\u0060 to detect Dropbox Sign text tags."
+      },
+      "EmbeddedEditUrlRequestSenderOptions": {
+        "type": "object",
+        "properties": {
+          "signer_experience_control": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperienceControl"
+          },
+          "signer_experience": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperience"
+          }
+        },
+        "description": "Controls which signer experience settings the sender can change and sets defaults for the signing experience. Omitted values inherit saved settings where available."
+      },
+      "SubSenderOptionsSignerExperience": {
+        "type": "object",
+        "properties": {
+          "form_view": {
+            "$ref": "#/components/schemas/SubSignerExperienceFormView"
+          }
+        },
+        "description": "Default settings for the signing experience. Each omitted setting inherits the saved template or draft setting where available. For a draft that combines templates, form view must be supported by all templates. If they support form view but have different defaults and you omit \u0060form_view\u0060, the signer starts with form view off and may turn it on. The response includes a warning."
+      },
+      "TemplateCreateRequestSenderOptions": {
+        "type": "object",
+        "properties": {
+          "signer_experience_control": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperienceControl"
+          },
+          "signer_experience": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperience"
+          }
+        },
+        "description": "Controls which signer experience settings the sender can change and sets defaults for the signing experience. Omitted values inherit saved settings where available."
+      },
+      "TemplateCreateEmbeddedDraftRequestSenderOptions": {
+        "type": "object",
+        "properties": {
+          "signer_experience_control": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperienceControl"
+          },
+          "signer_experience": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperience"
+          }
+        },
+        "description": "Controls which signer experience settings the sender can change and sets defaults for the signing experience. Omitted values inherit saved settings where available."
+      },
+      "UnclaimedDraftCreateRequestSenderOptions": {
+        "type": "object",
+        "properties": {
+          "signer_experience_control": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperienceControl"
+          },
+          "signer_experience": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperience"
+          }
+        },
+        "description": "Controls which signer experience settings the sender can change and sets defaults for the signing experience. Omitted values inherit saved settings where available."
+      },
+      "UnclaimedDraftCreateEmbeddedRequestSenderOptions": {
+        "type": "object",
+        "properties": {
+          "signer_experience_control": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperienceControl"
+          },
+          "signer_experience": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperience"
+          }
+        },
+        "description": "Controls which signer experience settings the sender can change and sets defaults for the signing experience. Omitted values inherit saved settings where available."
+      },
+      "UnclaimedDraftCreateEmbeddedWithTemplateRequestSenderOptions": {
+        "type": "object",
+        "properties": {
+          "signer_experience_control": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperienceControl"
+          },
+          "signer_experience": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperience"
+          }
+        },
+        "description": "Controls which signer experience settings the sender can change and sets defaults for the signing experience. Omitted values inherit saved settings where available."
+      },
+      "UnclaimedDraftEditAndResendRequestSenderOptions": {
+        "type": "object",
+        "properties": {
+          "signer_experience_control": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperienceControl"
+          },
+          "signer_experience": {
+            "$ref": "#/components/schemas/SubSenderOptionsSignerExperience"
+          }
+        },
+        "description": "Controls which signer experience settings the sender can change and sets defaults for the signing experience. Omitted values inherit saved settings where available."
       },
       "AccountSettingsResponseSettingsCompany": {
         "required": [
@@ -21418,6 +21535,30 @@
         },
         "description": "Events for which CC recipients receive notifications."
       },
+      "TemplateResponseSenderOptionsComposed": {
+        "type": "object",
+        "properties": {
+          "signer_experience_control": {
+            "$ref": "#/components/schemas/TemplateResponseSenderOptionsSignerExperienceControl"
+          },
+          "signer_experience": {
+            "$ref": "#/components/schemas/TemplateResponseSenderOptionsSignerExperience"
+          }
+        },
+        "description": "Controls which signer experience settings the sender can change and sets defaults for the signing experience. Omitted values inherit saved settings where available."
+      },
+      "TemplateResponseSenderOptionsSignerExperience": {
+        "required": [
+          "form_view"
+        ],
+        "type": "object",
+        "properties": {
+          "form_view": {
+            "$ref": "#/components/schemas/SignatureRequestSignerExperienceFormView"
+          }
+        },
+        "description": "Default settings for the signing experience. Each omitted setting inherits the saved template or draft setting where available. For a draft that combines templates, form view must be supported by all templates. If they support form view but have different defaults and you omit \u0060form_view\u0060, the signer starts with form view off and may turn it on. The response includes a warning."
+      },
       "FaxFiles200PdfResponseSchema": {
         "type": "string",
         "format": "binary"
@@ -22337,6 +22478,33 @@
           ]
         }
       },
+      "SubSenderOptionsSignerExperienceControl": {
+        "enum": [
+          "editable",
+          "readonly",
+          "hidden"
+        ],
+        "type": "string",
+        "description": "Use \u0060editable\u0060 to show the controls and let the sender change the settings, \u0060readonly\u0060 to show the controls without allowing changes, or \u0060hidden\u0060 to hide the controls while applying the configured settings.\nWhen omitted, the control mode inherits the saved setting. If there is no saved setting, the controls are editable for drafts without templates and read-only for drafts with templates, subject to existing visibility restrictions. Conflicting control modes across templates use \u0060readonly\u0060 and return a warning.",
+        "x-ms-enum": {
+          "name": "SubSenderOptionsSignerExperienceControl",
+          "modelAsString": false,
+          "values": [
+            {
+              "value": "editable",
+              "name": "Editable"
+            },
+            {
+              "value": "readonly",
+              "name": "ReadonlyValue"
+            },
+            {
+              "value": "hidden",
+              "name": "Hidden"
+            }
+          ]
+        }
+      },
       "SubSignatureRequestSignerSmsPhoneNumberType": {
         "enum": [
           "authentication",
@@ -22377,6 +22545,38 @@
             {
               "value": "delivery",
               "name": "Delivery"
+            }
+          ]
+        }
+      },
+      "SubSignerExperienceFormView": {
+        "enum": [
+          "disabled",
+          "enabled",
+          "enabled_by_default",
+          "forced"
+        ],
+        "type": "string",
+        "description": "Changes the form view setting experienced by the signer. Supported versions are:\n - \u0060disabled\u0060 - Form view is disabled, and the signer cannot change it\n - \u0060enabled\u0060 - Form view is disabled initially, the signer can turn it on using a toggle\n - \u0060enabled_by_default\u0060 - Form view is enabled initially. The signer can turn it off using a toggle\n - \u0060forced\u0060 - Form view is enabled initially. The signer cannot change it, the toggle is hidden.",
+        "x-ms-enum": {
+          "name": "SubSignerExperienceFormView",
+          "modelAsString": false,
+          "values": [
+            {
+              "value": "disabled",
+              "name": "Disabled"
+            },
+            {
+              "value": "enabled",
+              "name": "Enabled"
+            },
+            {
+              "value": "enabled_by_default",
+              "name": "EnabledByDefault"
+            },
+            {
+              "value": "forced",
+              "name": "Forced"
             }
           ]
         }
@@ -22689,6 +22889,38 @@
           ]
         }
       },
+      "SignatureRequestSignerExperienceFormView": {
+        "enum": [
+          "disabled",
+          "enabled",
+          "enabled_by_default",
+          "forced"
+        ],
+        "type": "string",
+        "description": "Changes the form view setting experienced by the signer. Supported versions are:\n - \u0060disabled\u0060 - Form view is disabled, and the signer cannot change it\n - \u0060enabled\u0060 - Form view is disabled initially, the signer can turn it on using a toggle\n - \u0060enabled_by_default\u0060 - Form view is enabled initially. The signer can turn it off using a toggle\n - \u0060forced\u0060 - Form view is enabled initially. The signer cannot change it, the toggle is hidden.",
+        "x-ms-enum": {
+          "name": "SignatureRequestSignerExperienceFormView",
+          "modelAsString": false,
+          "values": [
+            {
+              "value": "disabled",
+              "name": "Disabled"
+            },
+            {
+              "value": "enabled",
+              "name": "Enabled"
+            },
+            {
+              "value": "enabled_by_default",
+              "name": "EnabledByDefault"
+            },
+            {
+              "value": "forced",
+              "name": "Forced"
+            }
+          ]
+        }
+      },
       "TemplateResponseDocumentFormFieldTextValidationType": {
         "enum": [
           "numbers_only",
@@ -22748,6 +22980,33 @@
             {
               "value": "custom_regex",
               "name": "CustomRegex"
+            }
+          ]
+        }
+      },
+      "TemplateResponseSenderOptionsSignerExperienceControl": {
+        "enum": [
+          "editable",
+          "readonly",
+          "hidden"
+        ],
+        "type": "string",
+        "description": "Use \u0060editable\u0060 to show the controls and let the sender change the settings, \u0060readonly\u0060 to show the controls without allowing changes, or \u0060hidden\u0060 to hide the controls while applying the configured settings.\nWhen omitted, the control mode inherits the saved setting. If there is no saved setting, the controls are editable for drafts without templates and read-only for drafts with templates, subject to existing visibility restrictions. Conflicting control modes across templates use \u0060readonly\u0060 and return a warning.",
+        "x-ms-enum": {
+          "name": "TemplateResponseSenderOptionsSignerExperienceControl",
+          "modelAsString": false,
+          "values": [
+            {
+              "value": "editable",
+              "name": "Editable"
+            },
+            {
+              "value": "readonly",
+              "name": "ReadonlyValue"
+            },
+            {
+              "value": "hidden",
+              "name": "Hidden"
             }
           ]
         }
@@ -25443,6 +25702,27 @@
         ]
       }
     },
+    "SubSenderOptions": {
+      "type": "object",
+      "properties": {
+        "signer_experience_control": {
+          "$ref": "#/components/schemas/SubSenderOptionsSignerExperienceControl"
+        },
+        "signer_experience": {
+          "$ref": "#/components/schemas/SubSenderOptionsSignerExperience"
+        }
+      },
+      "description": "Controls which signer experience settings the sender can change and sets defaults for the signing experience. Omitted values inherit saved settings where available."
+    },
+    "SubSignerExperience": {
+      "type": "object",
+      "properties": {
+        "form_view": {
+          "$ref": "#/components/schemas/SubSignerExperienceFormView"
+        }
+      },
+      "description": "Configuration options for modifying the settings of the signer application. Supports changing the form view behavior."
+    },
     "SettingResponse": {
       "required": [
         "value",
@@ -25552,6 +25832,32 @@
           }
         ]
       }
+    },
+    "SignatureRequestSignerExperience": {
+      "required": [
+        "form_view"
+      ],
+      "type": "object",
+      "properties": {
+        "form_view": {
+          "$ref": "#/components/schemas/SignatureRequestSignerExperienceFormView"
+        }
+      },
+      "description": "Configuration options for modifying the settings of the signer application. Supports changing the form view behavior.",
+      "x-internal-class": true
+    },
+    "TemplateResponseSenderOptions": {
+      "type": "object",
+      "properties": {
+        "signer_experience_control": {
+          "$ref": "#/components/schemas/TemplateResponseSenderOptionsSignerExperienceControl"
+        },
+        "signer_experience": {
+          "$ref": "#/components/schemas/TemplateResponseSenderOptionsSignerExperience"
+        }
+      },
+      "description": "The sender controls and signer experience settings saved on this template.",
+      "x-internal-class": true
     },
     "EventCallbackResponseResponsePlain": {
       "type": "string",

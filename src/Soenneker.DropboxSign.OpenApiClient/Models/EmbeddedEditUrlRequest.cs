@@ -31,6 +31,8 @@ namespace Soenneker.DropboxSign.OpenApiClient.Models
             else if (parseNode.GetChildNode("merge_fields") is { } nullNodeMergeFields && nullNodeMergeFields.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MergeFields = null;
             if (parseNode.GetChildNode("preview_only") is null) { _explicitNullValuePreviewOnly = default!; _explicitNullProperties?.Remove("preview_only"); }
             else if (parseNode.GetChildNode("preview_only") is { } nullNodePreviewOnly && nullNodePreviewOnly.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PreviewOnly = null;
+            if (parseNode.GetChildNode("sender_options") is null) { _explicitNullValueSenderOptions = default!; _explicitNullProperties?.Remove("sender_options"); }
+            else if (parseNode.GetChildNode("sender_options") is { } nullNodeSenderOptions && nullNodeSenderOptions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SenderOptions = null;
             if (parseNode.GetChildNode("show_preview") is null) { _explicitNullValueShowPreview = default!; _explicitNullProperties?.Remove("show_preview"); }
             else if (parseNode.GetChildNode("show_preview") is { } nullNodeShowPreview && nullNodeShowPreview.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ShowPreview = null;
             if (parseNode.GetChildNode("show_progress_stepper") is null) { _explicitNullValueShowProgressStepper = default!; _explicitNullProperties?.Remove("show_progress_stepper"); }
@@ -83,6 +85,16 @@ namespace Soenneker.DropboxSign.OpenApiClient.Models
         /// <summary>This allows the requester to enable the preview experience (i.e. does not allow the requester&apos;s end user to add any additional fields via the editor).**NOTE:** This parameter overwrites `show_preview=true` (if set).</summary>
         public bool? PreviewOnly { get => _explicitNullValuePreviewOnly; set { _explicitNullValuePreviewOnly = value; AdditionalData?.Remove("preview_only"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("preview_only"); else _explicitNullProperties?.Remove("preview_only"); } }
         private bool? _explicitNullValuePreviewOnly = default!;
+        /// <summary>Controls which signer experience settings the sender can change and sets defaults for the signing experience. Omitted values inherit saved settings where available.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.DropboxSign.OpenApiClient.Models.EmbeddedEditUrlRequestSenderOptions? SenderOptions { get => _explicitNullValueSenderOptions; set { _explicitNullValueSenderOptions = value; AdditionalData?.Remove("sender_options"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sender_options"); else _explicitNullProperties?.Remove("sender_options"); } }
+        private global::Soenneker.DropboxSign.OpenApiClient.Models.EmbeddedEditUrlRequestSenderOptions? _explicitNullValueSenderOptions = default!;
+#nullable restore
+#else
+        public global::Soenneker.DropboxSign.OpenApiClient.Models.EmbeddedEditUrlRequestSenderOptions SenderOptions { get => _explicitNullValueSenderOptions; set { _explicitNullValueSenderOptions = value; AdditionalData?.Remove("sender_options"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sender_options"); else _explicitNullProperties?.Remove("sender_options"); } }
+        private global::Soenneker.DropboxSign.OpenApiClient.Models.EmbeddedEditUrlRequestSenderOptions _explicitNullValueSenderOptions = default!;
+#endif
         /// <summary>This allows the requester to enable the editor/preview experience.</summary>
         public bool? ShowPreview { get => _explicitNullValueShowPreview; set { _explicitNullValueShowPreview = value; AdditionalData?.Remove("show_preview"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("show_preview"); else _explicitNullProperties?.Remove("show_preview"); } }
         private bool? _explicitNullValueShowPreview = default!;
@@ -122,7 +134,7 @@ namespace Soenneker.DropboxSign.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(10)
+            return new Dictionary<string, Action<IParseNode>>(11)
             {
                 { "allow_edit_ccs", n => { AllowEditCcs = n.GetBoolValue(); } },
                 { "cc_roles", n => { CcRoles = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -131,6 +143,7 @@ namespace Soenneker.DropboxSign.OpenApiClient.Models
                 { "force_subject_message", n => { ForceSubjectMessage = n.GetBoolValue(); } },
                 { "merge_fields", n => { MergeFields = n.GetCollectionOfObjectValues<global::Soenneker.DropboxSign.OpenApiClient.Models.SubMergeField>(global::Soenneker.DropboxSign.OpenApiClient.Models.SubMergeField.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "preview_only", n => { PreviewOnly = n.GetBoolValue(); } },
+                { "sender_options", n => { SenderOptions = n.GetObjectValue<global::Soenneker.DropboxSign.OpenApiClient.Models.EmbeddedEditUrlRequestSenderOptions>(global::Soenneker.DropboxSign.OpenApiClient.Models.EmbeddedEditUrlRequestSenderOptions.CreateFromDiscriminatorValue); } },
                 { "show_preview", n => { ShowPreview = n.GetBoolValue(); } },
                 { "show_progress_stepper", n => { ShowProgressStepper = n.GetBoolValue(); } },
                 { "test_mode", n => { TestMode = n.GetBoolValue(); } },
@@ -150,6 +163,7 @@ namespace Soenneker.DropboxSign.OpenApiClient.Models
             writer.WriteBoolValue("force_subject_message", ForceSubjectMessage);
             writer.WriteCollectionOfObjectValues<global::Soenneker.DropboxSign.OpenApiClient.Models.SubMergeField>("merge_fields", MergeFields);
             writer.WriteBoolValue("preview_only", PreviewOnly);
+            writer.WriteObjectValue<global::Soenneker.DropboxSign.OpenApiClient.Models.EmbeddedEditUrlRequestSenderOptions>("sender_options", SenderOptions);
             writer.WriteBoolValue("show_preview", ShowPreview);
             writer.WriteBoolValue("show_progress_stepper", ShowProgressStepper);
             writer.WriteBoolValue("test_mode", TestMode);
