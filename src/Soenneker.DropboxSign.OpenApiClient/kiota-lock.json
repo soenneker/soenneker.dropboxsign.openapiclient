@@ -2,7 +2,7 @@
   "descriptionHash": "C5BFDB2F7593A6CCFEEA28615A43697D068B0A33CFD6DB950E7FC975563BB0A153D36DC1D9D8C5D6B3E9269EA35308286613D2C0773A2AAD46333024B000C677",
   "descriptionLocation": "../../fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "DropboxSignOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.DropboxSign.OpenApiClient",
