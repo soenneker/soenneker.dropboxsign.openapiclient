@@ -160,6 +160,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/AccountCreateExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -314,6 +321,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/AccountGetExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -465,6 +479,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/AccountUpdateExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -606,6 +627,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/AccountSettingsGetExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/AccountSettingsGetExample.go"
             }
           },
           {
@@ -764,6 +792,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/AccountSettingsUpdateExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -914,6 +949,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/AccountVerifyExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/AccountVerifyExample.go"
             }
           },
           {
@@ -1102,6 +1144,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/ApiAppCreateExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -1249,6 +1298,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/ApiAppGetExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/ApiAppGetExample.go"
             }
           },
           {
@@ -1420,6 +1476,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/ApiAppUpdateExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -1553,6 +1616,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/ApiAppDeleteExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/ApiAppDeleteExample.go"
             }
           },
           {
@@ -1708,6 +1778,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/ApiAppListExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/ApiAppListExample.go"
             }
           },
           {
@@ -1877,6 +1954,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/BulkSendJobGetExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -2033,6 +2117,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/BulkSendJobListExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -2179,6 +2270,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/DocumentDetectFieldsExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/DocumentDetectFieldsExample.go"
             }
           },
           {
@@ -2347,6 +2445,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/EmbeddedEditUrlExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -2500,6 +2605,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/EmbeddedSignUrlExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -2645,6 +2757,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/FaxGetExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -2773,6 +2892,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/FaxDeleteExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/FaxDeleteExample.go"
             }
           },
           {
@@ -2916,6 +3042,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/FaxFilesExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/FaxFilesExample.go"
             }
           },
           {
@@ -3064,6 +3197,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/FaxLineAddUserExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/FaxLineAddUserExample.go"
             }
           },
           {
@@ -3232,6 +3372,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/FaxLineAreaCodeGetExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -3380,6 +3527,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/FaxLineCreateExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -3525,6 +3679,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/FaxLineGetExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -3663,6 +3824,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/FaxLineDeleteExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/FaxLineDeleteExample.go"
             }
           },
           {
@@ -3835,6 +4003,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/FaxLineListExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -3980,6 +4155,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/FaxLineRemoveUserExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/FaxLineRemoveUserExample.go"
             }
           },
           {
@@ -4138,6 +4320,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/FaxListExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -4291,6 +4480,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/FaxSendExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -4434,6 +4630,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/OauthTokenGenerateExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/OauthTokenGenerateExample.go"
             }
           },
           {
@@ -4584,6 +4787,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/OauthTokenRefreshExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -4727,6 +4937,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/ReportCreateExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/ReportCreateExample.go"
             }
           },
           {
@@ -4883,6 +5100,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/SignatureRequestBulkCreateEmbeddedWithTemplateExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestBulkCreateEmbeddedWithTemplateExample.go"
             }
           },
           {
@@ -5045,6 +5269,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestBulkSendWithTemplateExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -5194,6 +5425,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/SignatureRequestCancelExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestCancelExample.go"
             }
           },
           {
@@ -5358,6 +5596,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestCreateEmbeddedExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -5513,6 +5758,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/SignatureRequestCreateEmbeddedWithTemplateExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestCreateEmbeddedWithTemplateExample.go"
             }
           },
           {
@@ -5693,6 +5945,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestEditExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -5869,6 +6128,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestEditEmbeddedExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -6039,6 +6305,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/SignatureRequestEditEmbeddedWithTemplateExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestEditEmbeddedWithTemplateExample.go"
             }
           },
           {
@@ -6216,6 +6489,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestEditWithTemplateExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -6389,6 +6669,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestFilesExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -6445,7 +6732,7 @@
                 },
                 "examples": {
                   "example": {
-                    "$ref": "#/components/examples/SignatureRequestFilesResponse"
+                    "$ref": "#/components/examples/FileResponseDataUri"
                   }
                 }
               }
@@ -6543,6 +6830,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/SignatureRequestFilesAsDataUriExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestFilesAsDataUriExample.go"
             }
           },
           {
@@ -6712,6 +7006,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestFilesAsFileUrlExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -6863,6 +7164,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/SignatureRequestGetExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestGetExample.go"
             }
           },
           {
@@ -7042,6 +7350,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestListExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -7189,6 +7504,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/SignatureRequestReleaseHoldExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestReleaseHoldExample.go"
             }
           },
           {
@@ -7364,6 +7686,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestRemindExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -7507,6 +7836,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/SignatureRequestRemoveExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestRemoveExample.go"
             }
           },
           {
@@ -7672,6 +8008,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestSendExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -7825,6 +8168,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/SignatureRequestSendWithTemplateExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestSendWithTemplateExample.go"
             }
           },
           {
@@ -7996,6 +8346,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/SignatureRequestUpdateExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -8163,6 +8520,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TeamAddMemberExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -8313,6 +8677,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TeamCreateExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -8433,6 +8804,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/TeamDeleteExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TeamDeleteExample.go"
             }
           },
           {
@@ -8571,6 +8949,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/TeamGetExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TeamGetExample.go"
             }
           },
           {
@@ -8719,6 +9104,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/TeamUpdateExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TeamUpdateExample.go"
             }
           },
           {
@@ -8871,6 +9263,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TeamInfoExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -9014,6 +9413,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/TeamInvitesExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TeamInvitesExample.go"
             }
           },
           {
@@ -9184,6 +9590,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/TeamMembersExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TeamMembersExample.go"
             }
           },
           {
@@ -9370,6 +9783,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TeamRemoveMemberExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -9511,6 +9931,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/TeamSettingsGetExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TeamSettingsGetExample.go"
             }
           },
           {
@@ -9666,6 +10093,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/TeamSettingsUpdateExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TeamSettingsUpdateExample.go"
             }
           },
           {
@@ -9839,6 +10273,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TeamSubTeamsExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -10001,6 +10442,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/TemplateAddUserExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TemplateAddUserExample.go"
             }
           },
           {
@@ -10174,6 +10622,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TemplateCreateExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -10344,6 +10799,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TemplateCreateEmbeddedDraftExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -10489,6 +10951,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/TemplateDeleteExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TemplateDeleteExample.go"
             }
           },
           {
@@ -10664,6 +11133,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TemplateFilesExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -10720,7 +11196,7 @@
                 },
                 "examples": {
                   "example": {
-                    "$ref": "#/components/examples/TemplateFilesResponse"
+                    "$ref": "#/components/examples/FileResponseDataUri"
                   }
                 }
               }
@@ -10817,6 +11293,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/TemplateFilesAsDataUriExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TemplateFilesAsDataUriExample.go"
             }
           },
           {
@@ -10985,6 +11468,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TemplateFilesAsFileUrlExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -11132,6 +11622,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/TemplateGetExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TemplateGetExample.go"
             }
           },
           {
@@ -11311,6 +11808,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TemplateListExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -11473,6 +11977,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/TemplateRemoveUserExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TemplateRemoveUserExample.go"
             }
           },
           {
@@ -11649,6 +12160,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/TemplateUpdateFilesExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -11810,6 +12328,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/UnclaimedDraftCreateExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/UnclaimedDraftCreateExample.go"
             }
           },
           {
@@ -11984,6 +12509,13 @@
             }
           },
           {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/UnclaimedDraftCreateEmbeddedExample.go"
+            }
+          },
+          {
             "lang": "cURL",
             "label": "cURL",
             "source": {
@@ -12142,6 +12674,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/UnclaimedDraftCreateEmbeddedWithTemplateExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/UnclaimedDraftCreateEmbeddedWithTemplateExample.go"
             }
           },
           {
@@ -12314,6 +12853,13 @@
             "label": "Python",
             "source": {
               "$ref": "examples/UnclaimedDraftEditAndResendExample.py"
+            }
+          },
+          {
+            "lang": "Go",
+            "label": "Go",
+            "source": {
+              "$ref": "examples/UnclaimedDraftEditAndResendExample.go"
             }
           },
           {
@@ -24103,6 +24649,12 @@
         "summary": "Returns the properties and settings of multiple Faxes",
         "value": {
           "$ref": "examples/json/FaxListResponse.json"
+        }
+      },
+      "FileResponseDataUri": {
+        "summary": "Default Example",
+        "value": {
+          "$ref": "examples/json/FileResponseDataUri.json"
         }
       },
       "ReportCreateResponse": {
